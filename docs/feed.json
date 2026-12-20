@@ -4,10 +4,38 @@
     "name": "John's Campaign",
     "blog_url": "https://johnscampaign.org.uk/blog/"
   },
-  "generated_at": "2026-12-01T02:36:04Z",
-  "last_successful_update": "2026-12-01T02:36:04Z",
+  "generated_at": "2026-12-20T21:45:42Z",
+  "last_successful_update": "2026-12-20T21:45:42Z",
   "post_count": 6,
   "posts": [
+    {
+      "title": "A John’s Campaign Ambassador Explains Why She Cares",
+      "url": "https://johnscampaign.org.uk/post/a-john's-campaign-ambassador-explains-why-she-cares/",
+      "author": "Sian Williams",
+      "date": "2026-12-20",
+      "excerpt": "John’s Campaign ambassadors are health and care professionals who put their principles into practice wherever they work. You can contact them via the Ambassadors page . In this short introduction Sian Williams, senior staff nurse in the Accident and Emergency Department at Prince Charles Hospital, Merthyr Tydfil, explains why this means so much to her:",
+      "image": {
+        "url": "https://johnscampaign.org.uk/images/posts/sian-williams.jpg",
+        "alt": "Sian Williams",
+        "width": 800,
+        "height": 1065
+      },
+      "tags": []
+    },
+    {
+      "title": "When the Fear of Hospital Admission Becomes a Barrier to Healthcare",
+      "url": "https://johnscampaign.org.uk/post/when-the-fear-of-hospital-admission-becomes-a-barrier-to-healthcare/",
+      "author": "Sarah Rose",
+      "date": "2026-12-05",
+      "excerpt": "John’s Campaign was founded on the idea that what we then called ‘family carers’ (with a wide understanding of family) should have the right to continue their care if the person they support goes into hospital. Such people are now more often called ‘unpaid carers’. But what about the paid carers or personal assistants employed by people with complex disabilities? Surely they would be welcome to continue their expert…",
+      "image": {
+        "url": "https://johnscampaign.org.uk/images/posts/sarah-rose-fear-of-hospital-admission.jpg",
+        "alt": "Sarah Rose",
+        "width": 640,
+        "height": 360
+      },
+      "tags": []
+    },
     {
       "title": "An Open Letter to Baroness Merron",
       "url": "https://johnscampaign.org.uk/post/an-open-letter-to-baroness-merron/",
@@ -52,34 +80,6 @@
       "date": "2026-09-23",
       "excerpt": "Diarmuid Brannick reflects on the criticism he received when drawing attention to poor care on a ward where he was struggling to be allowed to support his mother. He believes that poor care of elderly patients is a scandal in plain sight:",
       "image": null,
-      "tags": []
-    },
-    {
-      "title": "The Sticker on the Wall - Ella's Story",
-      "url": "https://johnscampaign.org.uk/post/the-sticker-on-the-wall-ellas-story/",
-      "author": "Clair Walton",
-      "date": "2026-09-23",
-      "excerpt": "Clair Walton explains what small gaps in understanding and familiar care can mean to a 98 year old former nurse now living with dementia:",
-      "image": {
-        "url": "https://johnscampaign.org.uk/images/posts/clair-and-ella.jpg",
-        "alt": "Clair Walton",
-        "width": 1179,
-        "height": 1421
-      },
-      "tags": []
-    },
-    {
-      "title": "Why the Isle of Man is Joining John's Campaign",
-      "url": "https://johnscampaign.org.uk/post/why-the-iom-is-joining-jc/",
-      "author": "Rachel Taylor",
-      "date": "2026-09-03",
-      "excerpt": "Rachel Taylor , Senior Sister at Noble's Hospital on the Isle of Man, shares the story so far of their John's Campaign journey:",
-      "image": {
-        "url": "https://johnscampaign.org.uk/images/posts/rachel-taylor.jpg",
-        "alt": "Rachel Taylor",
-        "width": 1080,
-        "height": 1920
-      },
       "tags": []
     }
   ]
