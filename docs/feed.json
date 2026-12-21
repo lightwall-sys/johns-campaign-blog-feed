@@ -4,10 +4,19 @@
     "name": "John's Campaign",
     "blog_url": "https://johnscampaign.org.uk/blog/"
   },
-  "generated_at": "2026-12-20T21:45:42Z",
-  "last_successful_update": "2026-12-20T21:45:42Z",
+  "generated_at": "2026-12-21T05:54:21Z",
+  "last_successful_update": "2026-12-21T05:54:21Z",
   "post_count": 6,
   "posts": [
+    {
+      "title": "Briefing Paper: Health and Care Partner",
+      "url": "https://johnscampaign.org.uk/post/briefing-paper-health-and-care-partner/",
+      "author": "Julia Jones",
+      "date": "2026-12-21",
+      "excerpt": "When the House of Lords returns in the New Year, so will our attempt to achieve a legal right for everyone in health and care settings to nominate someone close to them as their Health and Care Partner. In the past we’ve used the terms care supporter, partner in care, essential carer and Gloria’s Law. This briefing note brings those terms together in an initiative that could potentially benefit us all:",
+      "image": null,
+      "tags": []
+    },
     {
       "title": "A John’s Campaign Ambassador Explains Why She Cares",
       "url": "https://johnscampaign.org.uk/post/a-john's-campaign-ambassador-explains-why-she-cares/",
@@ -71,15 +80,6 @@
         "width": 828,
         "height": 655
       },
-      "tags": []
-    },
-    {
-      "title": "Poor Care of Elderly Patients: A Scandal in Plain Sight?",
-      "url": "https://johnscampaign.org.uk/post/poor-care-of-elderly-patients-a-scandal-in-plain-sight/",
-      "author": "Diarmuid Brannick",
-      "date": "2026-09-23",
-      "excerpt": "Diarmuid Brannick reflects on the criticism he received when drawing attention to poor care on a ward where he was struggling to be allowed to support his mother. He believes that poor care of elderly patients is a scandal in plain sight:",
-      "image": null,
       "tags": []
     }
   ]
